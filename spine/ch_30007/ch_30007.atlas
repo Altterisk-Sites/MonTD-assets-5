@@ -1,0 +1,441 @@
+
+ch_30007.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BL
+  rotate: false
+  xy: 279, 962
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+B_Hair
+  rotate: false
+  xy: 741, 701
+  size: 210, 147
+  orig: 210, 147
+  offset: 0, 0
+  index: -1
+Ball
+  rotate: false
+  xy: 194, 34
+  size: 295, 277
+  orig: 311, 291
+  offset: 8, 7
+  index: -1
+Body
+  rotate: false
+  xy: 810, 228
+  size: 129, 260
+  orig: 129, 260
+  offset: 0, 0
+  index: -1
+Bokasi
+  rotate: false
+  xy: 668, 524
+  size: 175, 175
+  orig: 175, 175
+  offset: 0, 0
+  index: -1
+EF_Foot
+  rotate: false
+  xy: 0, 615
+  size: 392, 148
+  orig: 394, 150
+  offset: 1, 1
+  index: -1
+Eyebrow
+  rotate: false
+  xy: 75, 986
+  size: 79, 16
+  orig: 79, 16
+  offset: 0, 0
+  index: -1
+F_Hair
+  rotate: false
+  xy: 617, 714
+  size: 122, 145
+  orig: 122, 145
+  offset: 0, 0
+  index: -1
+F_Skirt
+  rotate: false
+  xy: 677, 861
+  size: 88, 85
+  orig: 88, 85
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 140, 773
+  size: 110, 116
+  orig: 110, 116
+  offset: 0, 0
+  index: -1
+L1_Back_EF_Circle
+  rotate: false
+  xy: 484, 313
+  size: 324, 209
+  orig: 326, 244
+  offset: 1, 1
+  index: -1
+L2_Back_EF_Circle
+  rotate: false
+  xy: 252, 765
+  size: 258, 119
+  orig: 260, 121
+  offset: 1, 1
+  index: -1
+L_Arm
+  rotate: false
+  xy: 278, 353
+  size: 204, 205
+  orig: 204, 205
+  offset: 0, 0
+  index: -1
+L_Breast
+  rotate: false
+  xy: 119, 913
+  size: 71, 67
+  orig: 71, 67
+  offset: 0, 0
+  index: -1
+L_Chain
+  rotate: false
+  xy: 558, 951
+  size: 64, 51
+  orig: 64, 51
+  offset: 0, 0
+  index: -1
+L_Earrings
+  rotate: false
+  xy: 156, 982
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+L_Eye1
+  rotate: false
+  xy: 240, 975
+  size: 37, 27
+  orig: 37, 27
+  offset: 0, 0
+  index: -1
+L_Eye2
+  rotate: false
+  xy: 6, 990
+  size: 35, 12
+  orig: 35, 12
+  offset: 0, 0
+  index: -1
+L_Skirt
+  rotate: false
+  xy: 491, 32
+  size: 295, 279
+  orig: 295, 279
+  offset: 0, 0
+  index: -1
+L_Star
+  rotate: false
+  xy: 363, 957
+  size: 26, 45
+  orig: 26, 45
+  offset: 0, 0
+  index: -1
+L_Veil1
+  rotate: false
+  xy: 767, 856
+  size: 94, 88
+  orig: 94, 88
+  offset: 0, 0
+  index: -1
+L_Veil2
+  rotate: false
+  xy: 624, 948
+  size: 132, 54
+  orig: 132, 54
+  offset: 0, 0
+  index: -1
+Long
+  rotate: false
+  xy: 970, 446
+  size: 32, 373
+  orig: 32, 373
+  offset: 0, 0
+  index: -1
+Point
+  rotate: false
+  xy: 0, 998
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+R_Arm
+  rotate: false
+  xy: 512, 731
+  size: 103, 140
+  orig: 103, 140
+  offset: 0, 0
+  index: -1
+R_Breast
+  rotate: false
+  xy: 758, 948
+  size: 71, 54
+  orig: 71, 54
+  offset: 0, 0
+  index: -1
+R_Chain
+  rotate: false
+  xy: 539, 873
+  size: 136, 73
+  orig: 136, 73
+  offset: 0, 0
+  index: -1
+R_Earrings
+  rotate: false
+  xy: 179, 982
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+R_Eye1
+  rotate: false
+  xy: 202, 977
+  size: 36, 25
+  orig: 36, 25
+  offset: 0, 0
+  index: -1
+R_Eye2
+  rotate: false
+  xy: 43, 987
+  size: 30, 15
+  orig: 31, 15
+  offset: 0, 0
+  index: -1
+R_Skirt1
+  rotate: false
+  xy: 391, 954
+  size: 165, 48
+  orig: 165, 48
+  offset: 0, 0
+  index: -1
+R_Star
+  rotate: false
+  xy: 950, 943
+  size: 39, 59
+  orig: 39, 59
+  offset: 0, 0
+  index: -1
+R_Veil
+  rotate: false
+  xy: 0, 432
+  size: 276, 181
+  orig: 276, 181
+  offset: 0, 0
+  index: -1
+Shing
+  rotate: false
+  xy: 394, 560
+  size: 272, 152
+  orig: 272, 152
+  offset: 0, 0
+  index: -1
+WH
+  rotate: false
+  xy: 321, 962
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+W_Ring1_1
+  rotate: false
+  xy: 192, 891
+  size: 172, 64
+  orig: 172, 64
+  offset: 0, 0
+  index: -1
+W_Ring1_2
+  rotate: false
+  xy: 366, 886
+  size: 171, 66
+  orig: 171, 66
+  offset: 0, 0
+  index: -1
+W_Ring2_1
+  rotate: false
+  xy: 831, 946
+  size: 117, 56
+  orig: 117, 56
+  offset: 0, 0
+  index: -1
+W_Ring2_2
+  rotate: false
+  xy: 0, 928
+  size: 117, 56
+  orig: 117, 56
+  offset: 0, 0
+  index: -1
+W_Ring3_1
+  rotate: false
+  xy: 863, 850
+  size: 92, 91
+  orig: 92, 91
+  offset: 0, 0
+  index: -1
+W_Ring3_2
+  rotate: false
+  xy: 0, 835
+  size: 93, 91
+  orig: 93, 91
+  offset: 0, 0
+  index: -1
+W_Ring4_1
+  rotate: false
+  xy: 957, 821
+  size: 42, 120
+  orig: 42, 120
+  offset: 0, 0
+  index: -1
+W_Ring4_2
+  rotate: false
+  xy: 95, 791
+  size: 43, 120
+  orig: 43, 120
+  offset: 0, 0
+  index: -1
+Weapon
+  rotate: false
+  xy: 845, 490
+  size: 123, 209
+  orig: 123, 209
+  offset: 0, 0
+  index: -1
+Weapon2
+  rotate: false
+  xy: 0, 205
+  size: 192, 225
+  orig: 192, 225
+  offset: 0, 0
+  index: -1
+
+ch_300072.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Bg_2
+  rotate: false
+  xy: 0, 809
+  size: 1000, 191
+  orig: 1000, 191
+  offset: 0, 0
+  index: -1
+L1_Back_EF_Mist
+  rotate: false
+  xy: 0, 488
+  size: 270, 319
+  orig: 272, 321
+  offset: 1, 1
+  index: -1
+L_Hair
+  rotate: false
+  xy: 586, 449
+  size: 225, 358
+  orig: 225, 358
+  offset: 0, 0
+  index: -1
+L_Leg
+  rotate: false
+  xy: 813, 352
+  size: 148, 455
+  orig: 148, 455
+  offset: 0, 0
+  index: -1
+R1_Back_EF_Mist
+  rotate: false
+  xy: 299, 1
+  size: 442, 446
+  orig: 444, 448
+  offset: 1, 1
+  index: -1
+R_Hair
+  rotate: false
+  xy: 272, 483
+  size: 312, 324
+  orig: 312, 324
+  offset: 0, 0
+  index: -1
+R_Skirt2
+  rotate: false
+  xy: 0, 105
+  size: 297, 376
+  orig: 297, 376
+  offset: 0, 0
+  index: -1
+
+ch_300073.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1280x720
+  rotate: false
+  xy: 0, 568
+  size: 640, 360
+  orig: 640, 360
+  offset: 0, 0
+  index: -1
+R1_Back_EF_Circle
+  rotate: false
+  xy: 642, 481
+  size: 286, 447
+  orig: 286, 448
+  offset: 0, 1
+  index: -1
+R_Leg
+  rotate: false
+  xy: 483, 53
+  size: 98, 513
+  orig: 98, 513
+  offset: 0, 0
+  index: -1
+Ring_S
+  rotate: false
+  xy: 0, 86
+  size: 481, 480
+  orig: 483, 481
+  offset: 1, 0
+  index: -1
+
+ch_300074.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Bg_1A
+  rotate: false
+  xy: 0, 0
+  size: 1000, 1000
+  orig: 1000, 1000
+  offset: 0, 0
+  index: -1
+
+ch_300075.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Bg_1B
+  rotate: false
+  xy: 0, 0
+  size: 1000, 1000
+  orig: 1000, 1000
+  offset: 0, 0
+  index: -1

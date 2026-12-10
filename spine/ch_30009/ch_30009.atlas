@@ -1,0 +1,525 @@
+
+ch_30009.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+04
+  rotate: false
+  xy: 225, 0
+  size: 308, 251
+  orig: 308, 251
+  offset: 0, 0
+  index: -1
+BL
+  rotate: false
+  xy: 649, 966
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+F_1
+  rotate: false
+  xy: 0, 191
+  size: 223, 221
+  orig: 223, 221
+  offset: 0, 0
+  index: -1
+F_2
+  rotate: false
+  xy: 577, 719
+  size: 138, 151
+  orig: 138, 151
+  offset: 0, 0
+  index: -1
+F_3
+  rotate: false
+  xy: 717, 681
+  size: 144, 164
+  orig: 144, 164
+  offset: 0, 0
+  index: -1
+F_4
+  rotate: false
+  xy: 361, 542
+  size: 208, 199
+  orig: 208, 199
+  offset: 0, 0
+  index: -1
+F_5
+  rotate: false
+  xy: 571, 464
+  size: 232, 215
+  orig: 232, 215
+  offset: 0, 0
+  index: -1
+MVV_Accessory_1
+  rotate: false
+  xy: 411, 890
+  size: 165, 83
+  orig: 165, 83
+  offset: 0, 0
+  index: -1
+MVV_Accessory_2
+  rotate: false
+  xy: 484, 976
+  size: 31, 30
+  orig: 31, 30
+  offset: 0, 0
+  index: -1
+MVV_Arm_L
+  rotate: false
+  xy: 0, 804
+  size: 100, 133
+  orig: 100, 133
+  offset: 0, 0
+  index: -1
+MVV_Arm_R
+  rotate: false
+  xy: 102, 779
+  size: 101, 135
+  orig: 101, 135
+  offset: 0, 0
+  index: -1
+MVV_Ear_L
+  rotate: false
+  xy: 285, 910
+  size: 62, 69
+  orig: 62, 69
+  offset: 0, 0
+  index: -1
+MVV_Ear_R
+  rotate: false
+  xy: 349, 904
+  size: 60, 72
+  orig: 60, 72
+  offset: 0, 0
+  index: -1
+MVV_Eye1_L1
+  rotate: false
+  xy: 288, 981
+  size: 32, 25
+  orig: 32, 25
+  offset: 0, 0
+  index: -1
+MVV_Eye1_L1_B
+  rotate: false
+  xy: 902, 957
+  size: 63, 49
+  orig: 63, 49
+  offset: 0, 0
+  index: -1
+MVV_Eye1_L2
+  rotate: false
+  xy: 6, 999
+  size: 20, 7
+  orig: 20, 7
+  offset: 0, 0
+  index: -1
+MVV_Eye2_L
+  rotate: false
+  xy: 257, 983
+  size: 29, 23
+  orig: 29, 23
+  offset: 0, 0
+  index: -1
+MVV_Eye2_L_B
+  rotate: false
+  xy: 842, 961
+  size: 58, 45
+  orig: 58, 45
+  offset: 0, 0
+  index: -1
+MVV_EyeBrow_L
+  rotate: false
+  xy: 188, 990
+  size: 28, 16
+  orig: 28, 16
+  offset: 0, 0
+  index: -1
+MVV_EyeBrow_L_B
+  rotate: false
+  xy: 517, 975
+  size: 56, 31
+  orig: 56, 31
+  offset: 0, 0
+  index: -1
+MVV_EyeBrow_R
+  rotate: false
+  xy: 121, 992
+  size: 29, 14
+  orig: 29, 14
+  offset: 0, 0
+  index: -1
+MVV_EyeBrow_R_B
+  rotate: false
+  xy: 355, 978
+  size: 57, 28
+  orig: 57, 28
+  offset: 0, 0
+  index: -1
+MVV_Eye_R1
+  rotate: false
+  xy: 322, 981
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+MVV_Eye_R1_B
+  rotate: false
+  xy: 0, 942
+  size: 61, 49
+  orig: 61, 49
+  offset: 0, 0
+  index: -1
+MVV_Eye_R2
+  rotate: false
+  xy: 28, 999
+  size: 19, 7
+  orig: 19, 7
+  offset: 0, 0
+  index: -1
+MVV_Face_1
+  rotate: false
+  xy: 901, 839
+  size: 95, 116
+  orig: 95, 116
+  offset: 0, 0
+  index: -1
+MVV_Face_2
+  rotate: false
+  xy: 49, 993
+  size: 70, 13
+  orig: 70, 13
+  offset: 0, 0
+  index: -1
+MVV_Face_B
+  rotate: false
+  xy: 805, 384
+  size: 190, 230
+  orig: 190, 230
+  offset: 0, 0
+  index: -1
+MVV_Hair_F
+  rotate: false
+  xy: 765, 847
+  size: 134, 112
+  orig: 134, 112
+  offset: 0, 0
+  index: -1
+MVV_Hair_F_B
+  rotate: false
+  xy: 653, 160
+  size: 266, 222
+  orig: 266, 222
+  offset: 0, 0
+  index: -1
+MVV_Hair_L1
+  rotate: false
+  xy: 205, 772
+  size: 110, 136
+  orig: 110, 136
+  offset: 0, 0
+  index: -1
+MVV_Hair_R1
+  rotate: false
+  xy: 317, 750
+  size: 98, 138
+  orig: 98, 138
+  offset: 0, 0
+  index: -1
+MVV_Hair_S
+  rotate: false
+  xy: 578, 872
+  size: 185, 92
+  orig: 185, 92
+  offset: 0, 0
+  index: -1
+MVV_Mouth1
+  rotate: false
+  xy: 218, 986
+  size: 37, 20
+  orig: 37, 20
+  offset: 0, 0
+  index: -1
+MVV_Mouth1_B
+  rotate: false
+  xy: 691, 966
+  size: 74, 40
+  orig: 74, 40
+  offset: 0, 0
+  index: -1
+MVV_Mouth2
+  rotate: false
+  xy: 152, 992
+  size: 34, 14
+  orig: 34, 14
+  offset: 0, 0
+  index: -1
+MVV_Mouth2_B
+  rotate: false
+  xy: 414, 978
+  size: 68, 28
+  orig: 68, 28
+  offset: 0, 0
+  index: -1
+MVV_Nose
+  rotate: false
+  xy: 0, 1001
+  size: 4, 5
+  orig: 4, 5
+  offset: 0, 0
+  index: -1
+MVV_Ribbon_F
+  rotate: false
+  xy: 192, 916
+  size: 91, 65
+  orig: 91, 65
+  offset: 0, 0
+  index: -1
+MVV_Ribbon_L1
+  rotate: false
+  xy: 128, 928
+  size: 62, 60
+  orig: 62, 60
+  offset: 0, 0
+  index: -1
+MVV_Ribbon_L2
+  rotate: false
+  xy: 575, 975
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+MVV_Ribbon_L3
+  rotate: false
+  xy: 967, 957
+  size: 31, 49
+  orig: 31, 49
+  offset: 0, 0
+  index: -1
+MVV_Ribbon_R1
+  rotate: false
+  xy: 63, 939
+  size: 63, 51
+  orig: 63, 51
+  offset: 0, 0
+  index: -1
+MVV_Ribbon_R2
+  rotate: false
+  xy: 604, 971
+  size: 43, 35
+  orig: 43, 35
+  offset: 0, 0
+  index: -1
+MVV_Ribbon_R3
+  rotate: false
+  xy: 767, 966
+  size: 31, 40
+  orig: 31, 40
+  offset: 0, 0
+  index: -1
+MVV_Skirt
+  rotate: false
+  xy: 0, 414
+  size: 358, 199
+  orig: 358, 199
+  offset: 0, 0
+  index: -1
+MVV_Tail
+  rotate: false
+  xy: 360, 253
+  size: 291, 209
+  orig: 291, 209
+  offset: 0, 0
+  index: -1
+MVV_Upper
+  rotate: false
+  xy: 417, 743
+  size: 158, 145
+  orig: 158, 145
+  offset: 0, 0
+  index: -1
+Shing
+  rotate: false
+  xy: 0, 615
+  size: 359, 133
+  orig: 359, 133
+  offset: 0, 0
+  index: -1
+Star
+  rotate: false
+  xy: 863, 616
+  size: 124, 221
+  orig: 124, 221
+  offset: 0, 0
+  index: -1
+WH
+  rotate: false
+  xy: 800, 966
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+
+ch_300092.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 389, 525
+  size: 262, 270
+  orig: 262, 270
+  offset: 0, 0
+  index: -1
+03
+  rotate: false
+  xy: 0, 530
+  size: 387, 265
+  orig: 387, 265
+  offset: 0, 0
+  index: -1
+BG_2
+  rotate: false
+  xy: 0, 797
+  size: 1000, 203
+  orig: 1000, 203
+  offset: 0, 0
+  index: -1
+MVV_Effect_2
+  rotate: false
+  xy: 0, 255
+  size: 875, 268
+  orig: 875, 268
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 653, 525
+  size: 262, 270
+  orig: 262, 270
+  offset: 0, 0
+  index: -1
+
+ch_300093.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+F_6
+  rotate: false
+  xy: 0, 602
+  size: 457, 307
+  orig: 457, 307
+  offset: 0, 0
+  index: -1
+MVV_Hair_B
+  rotate: false
+  xy: 400, 156
+  size: 509, 388
+  orig: 509, 388
+  offset: 0, 0
+  index: -1
+MVV_Leg_L
+  rotate: false
+  xy: 459, 550
+  size: 153, 359
+  orig: 153, 359
+  offset: 0, 0
+  index: -1
+MVV_Leg_R
+  rotate: false
+  xy: 614, 546
+  size: 158, 363
+  orig: 158, 363
+  offset: 0, 0
+  index: -1
+Ring
+  rotate: false
+  xy: 0, 202
+  size: 398, 398
+  orig: 398, 398
+  offset: 0, 0
+  index: -1
+
+ch_300094.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Frame
+  rotate: false
+  xy: 0, 502
+  size: 640, 360
+  orig: 640, 360
+  offset: 0, 0
+  index: -1
+SpeedLine1
+  rotate: false
+  xy: 0, 0
+  size: 500, 500
+  orig: 500, 500
+  offset: 0, 0
+  index: -1
+
+ch_300095.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+MVV_Effect_1
+  rotate: false
+  xy: 0, 272
+  size: 983, 711
+  orig: 983, 711
+  offset: 0, 0
+  index: -1
+
+ch_300096.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+MVV_Effect_3
+  rotate: false
+  xy: 0, 80
+  size: 944, 864
+  orig: 944, 864
+  offset: 0, 0
+  index: -1
+
+ch_300097.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG_Star
+  rotate: false
+  xy: 0, 107
+  size: 1000, 893
+  orig: 1000, 893
+  offset: 0, 0
+  index: -1
+
+ch_300098.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG_1
+  rotate: false
+  xy: 0, 0
+  size: 1000, 1000
+  orig: 1000, 1000
+  offset: 0, 0
+  index: -1

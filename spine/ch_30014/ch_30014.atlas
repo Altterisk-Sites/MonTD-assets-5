@@ -1,0 +1,322 @@
+
+ch_30014.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Cloud_B
+  rotate: false
+  xy: 472, 567
+  size: 428, 254
+  orig: 428, 254
+  offset: 0, 0
+  index: -1
+Cloud_C
+  rotate: false
+  xy: 4, 387
+  size: 443, 308
+  orig: 443, 308
+  offset: 0, 0
+  index: -1
+CutIn_B
+  rotate: false
+  xy: 451, 271
+  size: 491, 292
+  orig: 491, 292
+  offset: 0, 0
+  index: -1
+CutIn_C
+  rotate: false
+  xy: 4, 42
+  size: 376, 341
+  orig: 376, 341
+  offset: 0, 0
+  index: -1
+Eff_Flash
+  rotate: false
+  xy: 537, 849
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Eff_Kira
+  rotate: false
+  xy: 48, 921
+  size: 56, 56
+  orig: 64, 64
+  offset: 4, 4
+  index: -1
+Eff_Rainbow_Ring
+  rotate: false
+  xy: 173, 867
+  size: 110, 110
+  orig: 128, 128
+  offset: 9, 9
+  index: -1
+Eff_Ring_Flash
+  rotate: false
+  xy: 412, 855
+  size: 121, 122
+  orig: 128, 128
+  offset: 3, 3
+  index: -1
+Eff_SunBurst
+  rotate: false
+  xy: 287, 858
+  size: 121, 119
+  orig: 128, 128
+  offset: 3, 3
+  index: -1
+Eff_ring01
+  rotate: false
+  xy: 108, 916
+  size: 61, 61
+  orig: 64, 64
+  offset: 2, 1
+  index: -1
+Orb_Blue
+  rotate: false
+  xy: 669, 825
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+Orb_Green
+  rotate: false
+  xy: 825, 825
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+Orb_Red
+  rotate: false
+  xy: 4, 760
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+Orb_White
+  rotate: false
+  xy: 160, 702
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+Orb_Yellow
+  rotate: false
+  xy: 316, 699
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
+WH
+  rotate: false
+  xy: 4, 937
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+
+ch_300142.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Cloud_A
+  rotate: false
+  xy: 4, 664
+  size: 576, 343
+  orig: 576, 343
+  offset: 0, 0
+  index: -1
+Cloud_D
+  rotate: false
+  xy: 4, 308
+  size: 564, 352
+  orig: 564, 352
+  offset: 0, 0
+  index: -1
+CutIn_D
+  rotate: false
+  xy: 584, 653
+  size: 423, 354
+  orig: 423, 354
+  offset: 0, 0
+  index: -1
+
+ch_300143.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CutIn_A
+  rotate: false
+  xy: 4, 604
+  size: 449, 358
+  orig: 449, 358
+  offset: 0, 0
+  index: -1
+Flash
+  rotate: false
+  xy: 4, 117
+  size: 640, 360
+  orig: 640, 360
+  offset: 0, 0
+  index: -1
+Shijuu_A
+  rotate: false
+  xy: 457, 481
+  size: 505, 481
+  orig: 505, 481
+  offset: 0, 0
+  index: -1
+
+ch_300144.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1280720
+  rotate: false
+  xy: 4, 405
+  size: 640, 360
+  orig: 640, 360
+  offset: 0, 0
+  index: -1
+Eff_Line
+  rotate: false
+  xy: 4, 4
+  size: 689, 397
+  orig: 689, 397
+  offset: 0, 0
+  index: -1
+
+ch_300145.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Eff_Shijuu_D
+  rotate: false
+  xy: 4, 503
+  size: 564, 489
+  orig: 564, 489
+  offset: 0, 0
+  index: -1
+Shijuu_D
+  rotate: false
+  xy: 4, 4
+  size: 570, 495
+  orig: 570, 495
+  offset: 0, 0
+  index: -1
+
+ch_300146.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Eff_Shijuu_A
+  rotate: false
+  xy: 4, 488
+  size: 499, 501
+  orig: 499, 501
+  offset: 0, 0
+  index: -1
+Eff_Shijuu_A2
+  rotate: false
+  xy: 507, 353
+  size: 482, 636
+  orig: 482, 636
+  offset: 0, 0
+  index: -1
+
+ch_300147.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Eff_Shijuu_C
+  rotate: false
+  xy: 4, 4
+  size: 530, 582
+  orig: 530, 582
+  offset: 0, 0
+  index: -1
+
+ch_300148.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Shijuu_C
+  rotate: false
+  xy: 4, 4
+  size: 536, 589
+  orig: 536, 589
+  offset: 0, 0
+  index: -1
+
+ch_300149.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Shijuu_A2
+  rotate: false
+  xy: 4, 4
+  size: 489, 642
+  orig: 489, 642
+  offset: 0, 0
+  index: -1
+
+ch_3001410.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Eff_Shijuu_B
+  rotate: false
+  xy: 4, 4
+  size: 747, 837
+  orig: 747, 837
+  offset: 0, 0
+  index: -1
+
+ch_3001411.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Shijuu_B
+  rotate: false
+  xy: 4, 4
+  size: 752, 843
+  orig: 752, 843
+  offset: 0, 0
+  index: -1
+
+ch_3001412.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 4, 4
+  size: 1000, 1000
+  orig: 1000, 1000
+  offset: 0, 0
+  index: -1

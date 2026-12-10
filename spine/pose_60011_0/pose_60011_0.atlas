@@ -1,0 +1,273 @@
+
+pose_60011_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 218, 629
+  size: 1187, 1154
+  orig: 1187, 1154
+  offset: 0, 0
+  index: -1
+Cheek8
+  rotate: false
+  xy: 1677, 1747
+  size: 209, 134
+  orig: 209, 134
+  offset: 0, 0
+  index: -1
+Cheek9
+  rotate: false
+  xy: 2, 1676
+  size: 214, 136
+  orig: 214, 136
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 1123, 1801
+  size: 182, 101
+  orig: 182, 101
+  offset: 0, 0
+  index: -1
+Eye10
+  rotate: false
+  xy: 555, 1811
+  size: 187, 98
+  orig: 187, 98
+  offset: 0, 0
+  index: -1
+Eye11
+  rotate: false
+  xy: 2, 1852
+  size: 178, 64
+  orig: 178, 64
+  offset: 0, 0
+  index: -1
+Eye12
+  rotate: false
+  xy: 1764, 1883
+  size: 178, 59
+  orig: 178, 59
+  offset: 0, 0
+  index: -1
+Eye2
+  rotate: false
+  xy: 1307, 1785
+  size: 182, 101
+  orig: 182, 101
+  offset: 0, 0
+  index: -1
+Eye3
+  rotate: false
+  xy: 1491, 1777
+  size: 184, 104
+  orig: 184, 104
+  offset: 0, 0
+  index: -1
+Eye6
+  rotate: false
+  xy: 1491, 1777
+  size: 184, 104
+  orig: 184, 104
+  offset: 0, 0
+  index: -1
+Eye4
+  rotate: false
+  xy: 1584, 1883
+  size: 178, 59
+  orig: 178, 59
+  offset: 0, 0
+  index: -1
+Eye5
+  rotate: false
+  xy: 366, 1812
+  size: 187, 98
+  orig: 187, 98
+  offset: 0, 0
+  index: -1
+Eye7
+  rotate: false
+  xy: 182, 1814
+  size: 182, 97
+  orig: 182, 97
+  offset: 0, 0
+  index: -1
+Eye8
+  rotate: false
+  xy: 744, 1806
+  size: 187, 100
+  orig: 187, 100
+  offset: 0, 0
+  index: -1
+Eye9
+  rotate: false
+  xy: 933, 1804
+  size: 188, 100
+  orig: 188, 100
+  offset: 0, 0
+  index: -1
+Eyebrow1
+  rotate: false
+  xy: 615, 1911
+  size: 104, 31
+  orig: 104, 31
+  offset: 0, 0
+  index: -1
+Eyebrow10
+  rotate: false
+  xy: 359, 1913
+  size: 128, 29
+  orig: 128, 29
+  offset: 0, 0
+  index: -1
+Eyebrow2
+  rotate: false
+  xy: 1461, 1888
+  size: 121, 54
+  orig: 121, 54
+  offset: 0, 0
+  index: -1
+Eyebrow3
+  rotate: false
+  xy: 1081, 1906
+  size: 138, 36
+  orig: 138, 36
+  offset: 0, 0
+  index: -1
+Eyebrow4
+  rotate: false
+  xy: 964, 1907
+  size: 115, 35
+  orig: 115, 35
+  offset: 0, 0
+  index: -1
+Eyebrow5
+  rotate: false
+  xy: 489, 1912
+  size: 124, 30
+  orig: 124, 30
+  offset: 0, 0
+  index: -1
+Eyebrow6
+  rotate: false
+  xy: 1221, 1904
+  size: 140, 38
+  orig: 140, 38
+  offset: 0, 0
+  index: -1
+Eyebrow7
+  rotate: false
+  xy: 847, 1908
+  size: 115, 34
+  orig: 115, 34
+  offset: 0, 0
+  index: -1
+Eyebrow8
+  rotate: false
+  xy: 721, 1911
+  size: 124, 31
+  orig: 124, 31
+  offset: 0, 0
+  index: -1
+Eyebrow9
+  rotate: false
+  xy: 249, 1914
+  size: 108, 28
+  orig: 108, 28
+  offset: 0, 0
+  index: -1
+Mouth1
+  rotate: false
+  xy: 1363, 1901
+  size: 47, 41
+  orig: 47, 41
+  offset: 0, 0
+  index: -1
+Mouth10
+  rotate: false
+  xy: 24, 1932
+  size: 21, 10
+  orig: 21, 10
+  offset: 0, 0
+  index: -1
+Mouth2
+  rotate: false
+  xy: 148, 1920
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+Mouth3
+  rotate: false
+  xy: 47, 1929
+  size: 36, 13
+  orig: 36, 13
+  offset: 0, 0
+  index: -1
+Mouth4
+  rotate: false
+  xy: 1412, 1901
+  size: 47, 41
+  orig: 47, 41
+  offset: 0, 0
+  index: -1
+Mouth5
+  rotate: false
+  xy: 169, 1918
+  size: 43, 24
+  orig: 43, 24
+  offset: 0, 0
+  index: -1
+Mouth6
+  rotate: false
+  xy: 85, 1923
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+Mouth7
+  rotate: false
+  xy: 214, 1917
+  size: 33, 25
+  orig: 33, 25
+  offset: 0, 0
+  index: -1
+Mouth8
+  rotate: false
+  xy: 9, 1934
+  size: 13, 8
+  orig: 13, 8
+  offset: 0, 0
+  index: -1
+Mouth9
+  rotate: false
+  xy: 109, 1922
+  size: 37, 20
+  orig: 37, 20
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 2, 1937
+  size: 5, 5
+  orig: 5, 5
+  offset: 0, 0
+  index: -1
+
+pose_60011_02.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 2
+  size: 1123, 1849
+  orig: 1123, 1849
+  offset: 0, 0
+  index: -1

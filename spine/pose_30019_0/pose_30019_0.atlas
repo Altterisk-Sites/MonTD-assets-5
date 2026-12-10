@@ -1,0 +1,35 @@
+
+pose_30019_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 3
+  size: 1699, 1496
+  orig: 1699, 1496
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 200, 1591
+  size: 220, 110
+  orig: 220, 110
+  offset: 0, 0
+  index: -1
+Eye11
+  rotate: false
+  xy: 2, 1620
+  size: 196, 81
+  orig: 196, 81
+  offset: 0, 0
+  index: -1
+Eyebrow1
+  rotate: false
+  xy: 422, 1501
+  size: 243, 200
+  orig: 243, 200
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,28 @@
+
+pose_30025_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 212
+  size: 1257, 1047
+  orig: 1257, 1047
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 2, 108
+  size: 212, 102
+  orig: 212, 102
+  offset: 0, 0
+  index: -1
+Eye11
+  rotate: false
+  xy: 216, 147
+  size: 208, 63
+  orig: 208, 63
+  offset: 0, 0
+  index: -1

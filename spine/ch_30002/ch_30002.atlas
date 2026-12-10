@@ -1,0 +1,273 @@
+
+ch_30002.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+02_Body
+  rotate: false
+  xy: 850, 854
+  size: 164, 160
+  orig: 164, 160
+  offset: 0, 0
+  index: -1
+02_Fin
+  rotate: false
+  xy: 252, 942
+  size: 90, 72
+  orig: 90, 72
+  offset: 0, 0
+  index: -1
+02_Obj
+  rotate: false
+  xy: 322, 87
+  size: 348, 382
+  orig: 348, 382
+  offset: 0, 0
+  index: -1
+02_WingL
+  rotate: false
+  xy: 674, 316
+  size: 146, 299
+  orig: 146, 299
+  offset: 0, 0
+  index: -1
+02_WingR
+  rotate: false
+  xy: 242, 731
+  size: 494, 159
+  orig: 494, 159
+  offset: 0, 0
+  index: -1
+03_ArmL
+  rotate: false
+  xy: 346, 935
+  size: 76, 79
+  orig: 76, 79
+  offset: 0, 0
+  index: -1
+03_ArmR
+  rotate: false
+  xy: 426, 933
+  size: 79, 81
+  orig: 79, 81
+  offset: 0, 0
+  index: -1
+03_Body
+  rotate: false
+  xy: 591, 900
+  size: 95, 114
+  orig: 95, 114
+  offset: 0, 0
+  index: -1
+03_Head
+  rotate: false
+  xy: 4, 792
+  size: 97, 178
+  orig: 97, 178
+  offset: 0, 0
+  index: -1
+03_Jaw
+  rotate: false
+  xy: 133, 968
+  size: 59, 46
+  orig: 59, 46
+  offset: 0, 0
+  index: -1
+03_LegL
+  rotate: false
+  xy: 690, 894
+  size: 60, 120
+  orig: 60, 120
+  offset: 0, 0
+  index: -1
+03_LegR
+  rotate: false
+  xy: 754, 876
+  size: 92, 138
+  orig: 92, 138
+  offset: 0, 0
+  index: -1
+03_Neck
+  rotate: false
+  xy: 509, 903
+  size: 78, 111
+  orig: 78, 111
+  offset: 0, 0
+  index: -1
+03_WingL
+  rotate: false
+  xy: 244, 473
+  size: 426, 254
+  orig: 426, 254
+  offset: 0, 0
+  index: -1
+03_horn
+  rotate: false
+  xy: 196, 958
+  size: 52, 56
+  orig: 52, 56
+  offset: 0, 0
+  index: -1
+BL
+  rotate: false
+  xy: 89, 974
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+Eff01
+  rotate: false
+  xy: 105, 739
+  size: 133, 215
+  orig: 133, 215
+  offset: 0, 0
+  index: -1
+Eff02_01
+  rotate: false
+  xy: 975, 478
+  size: 18, 372
+  orig: 18, 372
+  offset: 0, 0
+  index: -1
+Eff03
+  rotate: false
+  xy: 12, 1004
+  size: 73, 10
+  orig: 73, 10
+  offset: 0, 0
+  index: -1
+Eff04
+  rotate: false
+  xy: 4, 155
+  size: 314, 314
+  orig: 314, 314
+  offset: 0, 0
+  index: -1
+Eff05
+  rotate: false
+  xy: 4, 491
+  size: 236, 236
+  orig: 236, 236
+  offset: 0, 0
+  index: -1
+Eff06
+  rotate: false
+  xy: 740, 619
+  size: 231, 231
+  orig: 231, 231
+  offset: 0, 0
+  index: -1
+Point
+  rotate: false
+  xy: 4, 1010
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+
+ch_300022.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+02_Tail
+  rotate: false
+  xy: 576, 574
+  size: 363, 365
+  orig: 363, 365
+  offset: 0, 0
+  index: -1
+03_WingR
+  rotate: false
+  xy: 4, 281
+  size: 458, 334
+  orig: 458, 334
+  offset: 0, 0
+  index: -1
+Flame1136x640
+  rotate: false
+  xy: 4, 619
+  size: 568, 320
+  orig: 568, 320
+  offset: 0, 0
+  index: -1
+
+ch_300023.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+03_Tail
+  rotate: false
+  xy: 4, 415
+  size: 627, 433
+  orig: 627, 433
+  offset: 0, 0
+  index: -1
+Eff02
+  rotate: false
+  xy: 635, 191
+  size: 213, 657
+  orig: 214, 659
+  offset: 0, 1
+  index: -1
+
+ch_300024.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+03_Obj
+  rotate: false
+  xy: 4, 158
+  size: 850, 696
+  orig: 850, 696
+  offset: 0, 0
+  index: -1
+
+ch_300025.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01_Neck
+  rotate: false
+  xy: 4, 79
+  size: 798, 723
+  orig: 798, 723
+  offset: 0, 0
+  index: -1
+
+ch_300026.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01_Head
+  rotate: false
+  xy: 4, 4
+  size: 721, 889
+  orig: 721, 889
+  offset: 0, 0
+  index: -1
+
+ch_300027.png
+pma: true
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 4, 4
+  size: 1000, 1000
+  orig: 1000, 1000
+  offset: 0, 0
+  index: -1

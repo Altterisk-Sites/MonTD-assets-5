@@ -1,5 +1,5 @@
 
-pose_10445_0.png
+pose_10445_0_R18.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -91,14 +91,14 @@ Cloud3
   index: -1
 Eye1
   rotate: false
-  xy: 1564, 412
+  xy: 714, 442
   size: 104, 58
   orig: 104, 58
   offset: 0, 0
   index: -1
 Eye10
   rotate: false
-  xy: 168, 18
+  xy: 1610, 146
   size: 104, 55
   orig: 104, 55
   offset: 0, 0
@@ -133,14 +133,14 @@ Eye14
   index: -1
 Eye2
   rotate: false
-  xy: 1724, 319
+  xy: 1625, 356
   size: 104, 55
   orig: 104, 55
   offset: 0, 0
   index: -1
 Eye9
   rotate: false
-  xy: 1724, 319
+  xy: 1625, 356
   size: 104, 55
   orig: 104, 55
   offset: 0, 0
@@ -154,14 +154,14 @@ Eye3
   index: -1
 Eye4
   rotate: false
-  xy: 1609, 146
+  xy: 1734, 319
   size: 104, 55
   orig: 104, 55
   offset: 0, 0
   index: -1
 Eye5
-  rotate: true
-  xy: 4, 1940
+  rotate: false
+  xy: 170, 19
   size: 104, 55
   orig: 104, 55
   offset: 0, 0
@@ -175,14 +175,14 @@ Eye6
   index: -1
 Eye7
   rotate: false
-  xy: 713, 443
+  xy: 1156, 531
   size: 104, 59
   orig: 104, 59
   offset: 0, 0
   index: -1
 Eye8
   rotate: false
-  xy: 1225, 505
+  xy: 1565, 415
   size: 104, 55
   orig: 104, 55
   offset: 0, 0
@@ -308,14 +308,14 @@ Glasses2
   index: -1
 Kira2
   rotate: false
-  xy: 1105, 1710
+  xy: 4, 1948
   size: 29, 37
   orig: 29, 37
   offset: 0, 0
   index: -1
 Kira3
   rotate: false
-  xy: 1229, 2025
+  xy: 4, 1925
   size: 18, 19
   orig: 18, 19
   offset: 0, 0
@@ -581,49 +581,49 @@ M_Tongue2
   index: -1
 Mouth1
   rotate: false
-  xy: 1140, 1942
+  xy: 1141, 1948
   size: 43, 44
   orig: 43, 44
   offset: 0, 0
   index: -1
 Mouth10
   rotate: false
-  xy: 1936, 2024
+  xy: 1207, 2024
   size: 32, 20
   orig: 32, 20
   offset: 0, 0
   index: -1
 Mouth11
   rotate: false
-  xy: 1196, 2011
+  xy: 1106, 1716
   size: 29, 33
   orig: 29, 33
   offset: 0, 0
   index: -1
 Mouth2
   rotate: false
-  xy: 156, 1817
+  xy: 1567, 2023
   size: 28, 21
   orig: 28, 21
   offset: 0, 0
   index: -1
 Mouth3
   rotate: false
-  xy: 803, 1971
+  xy: 1930, 2022
   size: 35, 23
   orig: 35, 23
   offset: 0, 0
   index: -1
 Mouth4
   rotate: false
-  xy: 4, 2031
+  xy: 1418, 2031
   size: 17, 13
   orig: 17, 13
   offset: 0, 0
   index: -1
 Mouth5
   rotate: false
-  xy: 63, 2034
+  xy: 235, 2034
   size: 23, 10
   orig: 23, 10
   offset: 0, 0
@@ -637,21 +637,21 @@ Mouth6
   index: -1
 Mouth7
   rotate: false
-  xy: 2015, 1833
+  xy: 814, 1973
   size: 28, 20
   orig: 28, 20
   offset: 0, 0
   index: -1
 Mouth8
   rotate: false
-  xy: 758, 2034
+  xy: 72, 2034
   size: 13, 10
   orig: 13, 10
   offset: 0, 0
   index: -1
 Mouth9
   rotate: false
-  xy: 234, 2035
+  xy: 734, 2035
   size: 23, 9
   orig: 23, 9
   offset: 0, 0
@@ -663,13 +663,6 @@ Neck
   orig: 83, 86
   offset: 0, 0
   index: -1
-Pants
-  rotate: false
-  xy: 4, 1049
-  size: 94, 119
-  orig: 94, 119
-  offset: 0, 0
-  index: -1
 R_Arm1
   rotate: false
   xy: 791, 1989
@@ -679,7 +672,7 @@ R_Arm1
   index: -1
 R_Arm2
   rotate: false
-  xy: 4, 697
+  xy: 4, 1045
   size: 67, 122
   orig: 67, 122
   offset: 0, 0
@@ -693,7 +686,7 @@ R_Arm_Acc1
   index: -1
 R_Arm_Acc2
   rotate: false
-  xy: 905, 1111
+  xy: 1150, 2002
   size: 55, 43
   orig: 55, 43
   offset: 0, 0
@@ -721,7 +714,7 @@ R_Frill1
   index: -1
 R_Frill2
   rotate: false
-  xy: 1149, 1989
+  xy: 4, 1989
   size: 43, 56
   orig: 43, 56
   offset: 0, 0
@@ -749,7 +742,7 @@ R_Hand1
   index: -1
 R_Hand2
   rotate: false
-  xy: 1149, 522
+  xy: 4, 742
   size: 72, 81
   orig: 72, 81
   offset: 0, 0
@@ -819,14 +812,14 @@ Splash5
   index: -1
 Sweat1
   rotate: false
-  xy: 1425, 2029
+  xy: 1242, 2029
   size: 8, 16
   orig: 8, 16
   offset: 0, 0
   index: -1
 Sweat2
   rotate: false
-  xy: 1573, 2012
+  xy: 50, 2012
   size: 17, 32
   orig: 17, 32
   offset: 0, 0
@@ -867,7 +860,7 @@ Swimring
   offset: 0, 0
   index: -1
 
-pose_10445_02.png
+pose_10445_0_R182.png
 pma: true
 size: 2048,2048
 format: RGBA8888
